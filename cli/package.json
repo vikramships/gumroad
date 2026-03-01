@@ -1,0 +1,28 @@
+{
+  "name": "gumroad-cli",
+  "version": "0.1.0",
+  "description": "AI-native CLI for Gumroad — gh-style ergonomics for creators and AI agents",
+  "type": "module",
+  "bin": {
+    "gumroad": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "test:smoke": "node scripts/smoke.js",
+    "test:unit": "node scripts/unit-api.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "commander": "^13.1.0",
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^3.25.67"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
